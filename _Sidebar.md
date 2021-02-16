@@ -1,5 +1,5 @@
 #### Home
-- [Mentor-To-Mentee](https://github.com/codestates/im24project2-VVS-client/wiki)
+- [Mentor-To-Mentee](https://github.com/jw3419/Mentor-to-Mentee-server/wiki)
 
 #### Team
   * [Member Role](https://github.com/codestates/Mentor-To-Mentee-client/wiki/Member-Role)
